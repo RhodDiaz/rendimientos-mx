@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+.pytest_cache/
+.DS_Store
+.env
+
+# Precios descargados, tickers y apodos: se quedan en cada computadora.
+datos_locales/
+# Se generan con correr_experimento.py.
+resultados/
+# Notas personales.
+/Experimento*.txt

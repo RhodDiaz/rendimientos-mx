@@ -4,6 +4,10 @@ Aplicación de escritorio para ver cuánto ha rendido una inversión **en pesos 
 
 Nació como un experimento para responder una pregunta: en una década perdida, ¿conviene más aportar poco a poco (DCA), invertir todo el primer día o guardar el efectivo?
 
+![Comparación de DCA, inversión única y efectivo con el S&P 500 entre 2000 y 2009](capturas/valor.png)
+
+*S&P 500 de 2000 a 2009, en pesos y con $10,000 al mes: el DCA terminó con un poco más que la inversión única.*
+
 ## Pensado para México
 
 - Trabaja con lo que se puede comprar desde México: acciones y ETF del Sistema Internacional de Cotizaciones (SIC), acciones mexicanas y fondos de inversión locales.
@@ -19,6 +23,22 @@ Nació como un experimento para responder una pregunta: en una década perdida, 
 - **Probar ventanas móviles:** repetir el experimento empezando en cada mes de la historia, para saber si un resultado fue la regla o suerte de la fecha.
 - **Descontar la inflación** con un botón.
 - **Agregar tus tickers** y ponerles apodo.
+
+## Capturas
+
+**Año por año.** Cuánto rindió cada año, con dividendos. Las barras rayadas son años incompletos.
+
+![Rendimiento anual del S&P 500 en pesos](capturas/anio_por_anio.png)
+
+**Ventanas móviles.** El mismo experimento a 3 años, empezando en cada mes. Las franjas grises son periodos en que la inversión única no le ganó a la inflación.
+
+![Ventanas móviles de 3 años con Nike](capturas/ventanas_moviles.png)
+
+**Precio y costo promedio.** Cuando el precio está abajo de tu costo, tus títulos valen menos de lo que pagaste.
+
+![Precio de Nike comparado con el costo promedio del DCA](capturas/precio_y_costo.png)
+
+Las cifras son de diciembre de 2026 y sirven de ejemplo; cambian al actualizar los datos.
 
 ## Ventajas y limitaciones
 

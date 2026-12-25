@@ -11,25 +11,57 @@ Nació como un experimento para responder una pregunta: en una década perdida, 
 - La inflación se descuenta con el INPC.
 - Los instrumentos que no están en el SIC quedan fuera del propósito del proyecto. El buscador no revisa si un ticker está listado ahí, así que eso te toca comprobarlo.
 
-## Qué puedes ver
+## Qué puedes hacer
 
-- Cuánto valdría tu dinero con DCA, inversión única o efectivo.
-- El precio del título comparado con tu costo promedio.
-- El rendimiento de cada año, incluido el año en curso.
-- Ventanas móviles: el mismo experimento empezando en cada mes de la historia.
+- **Comparar estrategias:** cuánto valdría tu dinero con DCA, inversión única o efectivo, con el monto, las fechas y la frecuencia que elijas.
+- **Ver el rendimiento de cada año**, incluido el año en curso, con dividendos e inflación.
+- **Comparar el precio del título con tu costo promedio.**
+- **Probar ventanas móviles:** repetir el experimento empezando en cada mes de la historia, para saber si un resultado fue la regla o suerte de la fecha.
+- **Descontar la inflación** con un botón.
+- **Agregar tus tickers** y ponerles apodo.
 
-No incluye comisiones ni impuestos. Es un proyecto para aprender, no una recomendación de inversión.
+## Ventajas y limitaciones
 
-## Cómo abrirlo
+| Ventajas | Limitaciones |
+|---|---|
+| Funciona en tu computadora, sin cuenta ni registro | No compra ni vende; no se conecta con ninguna casa de bolsa |
+| Tus tickers y apodos no salen de tu equipo | Los precios son diarios, no en tiempo real, y se actualizan cuando tú lo pides |
+| Todo en pesos, con dividendos e inflación de México | No descuenta comisiones ni impuestos, así que el rendimiento real sería menor |
+| Después de la primera descarga abre sin internet | Depende de Yahoo Finanzas, que a veces tiene huecos o errores en tickers mexicanos |
+| Compra solo títulos enteros, como lo harías en el SIC | Con montos chicos puede que no alcance para ningún título |
+| El motor de cálculo está separado y probado con casos hechos a mano | Los tickers que agregues no pasan por la revisión manual que tuvieron los incluidos |
+
+Es un proyecto para aprender, no una recomendación de inversión. Que algo haya rendido antes no asegura que lo vuelva a hacer.
+
+## Instalación
+
+Necesitas [Python](https://www.python.org/downloads/) 3.10 o posterior, [Git](https://git-scm.com/downloads) e internet para la primera vez. Se ha usado en macOS y Linux; en Windows no se ha probado.
+
+**macOS y Linux**
 
 ```bash
+git clone https://github.com/RhodDiaz/rendimientos-mx.git
+cd rendimientos-mx
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 python main.py
 ```
 
-Requiere Python 3.10 o posterior. El repositorio no trae datos: la primera vez se descargan de Yahoo Finanzas y Banxico, y se guardan en `datos_locales/`. Después abre sin internet.
+**Windows (PowerShell)**
+
+```powershell
+git clone https://github.com/RhodDiaz/rendimientos-mx.git
+cd rendimientos-mx
+py -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+python main.py
+```
+
+El repositorio no trae datos. La primera vez se descargan de Yahoo Finanzas y Banxico, tarda cerca de un minuto y quedan en `datos_locales/`. Para traer los más recientes, pulsa **Actualizar datos**.
+
+Las siguientes veces solo hay que entrar a la carpeta, activar el entorno (`source .venv/bin/activate`) y ejecutar `python main.py`.
 
 ## Probar ventanas móviles
 
@@ -78,3 +110,7 @@ Si defines la variable `BANXICO_TOKEN`, la descarga usa la API SIE oficial. Si n
 | `dca/presentacion` | Mostrar | el motor, PySide6 y Plotly |
 
 El motor no importa nada de las otras dos capas, así que puedes cambiar la interfaz sin tocar los cálculos.
+
+## Licencia
+
+[MIT](LICENSE). Los datos pertenecen a sus fuentes y no forman parte del repositorio.
